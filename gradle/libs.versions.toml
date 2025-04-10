@@ -3,7 +3,7 @@ kotlin = "2.1.20"
 jvm = "17"
 
 ktor = "2.3.12"
-poi = "5.2.5"
+poi = "5.4.1"
 
 [plugins]
 kotlin_jvm = { id = "org.jetbrains.kotlin.jvm", version.ref = "kotlin" }
