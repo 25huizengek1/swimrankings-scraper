@@ -26,8 +26,8 @@
     "@solidjs/router": "^0.12.0",
     "@solidjs/start": "^0.5.4",
     "solid-icons": "^1.1.0",
-    "solid-js": "^1.8.14",
-    "vite": "^5.4.6",
+    "solid-js": "^1.9.4",
+    "vite": "^5.4.19",
     "zod": "^3.22.4"
   },
   "engines": {
